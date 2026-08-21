@@ -47,6 +47,8 @@ class MuriloRoque:
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,mysql" alt="Python, JavaScript, HTML, CSS, Git, GitHub, VS Code e MySQL" />
+  <img width="48" height="48" src="https://cdn.jsdelivr.net/gh/selfhst/icons/webp/microsoft-power-automate.webp" alt="Microsoft Power Automate" title="Microsoft Power Automate" />
+  <img width="48" height="48" src="https://img.icons8.com/color/48/power-bi.png" alt="Microsoft Power BI" title="Microsoft Power BI" />
 </p>
 
 ## 🚀 Projetos em destaque
@@ -64,6 +66,8 @@ class MuriloRoque:
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mucamuca&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
   <br />
   <img src="https://streak-stats.demolab.com?user=mucamuca&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+  <br />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mucamuca&theme=tokyo-night&hide_border=true&area=true&custom_title=Gr%C3%A1fico%20de%20Contribui%C3%A7%C3%B5es" alt="Gráfico de contribuições de Murilo no GitHub" />
 </div>
 
 ---
