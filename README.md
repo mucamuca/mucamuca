@@ -4,8 +4,11 @@
 
 # Olá, eu sou o Murilo Roque 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4B4B&center=true&vCenter=true&width=700&lines=%3E+Resolvedor+de+problemas;%3E+Desenvolvedor+Full+Stack;%3E+Cientista+de+Dados;%3E+Engenheiro+de+Machine+Learning;%3E+Analista+de+Dados" alt="Áreas de atuação de Murilo Roque" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=FF4B4B&center=true&vCenter=true&repeat=true&width=700&height=45&lines=%3E+Resolvedor+de+problemas;%3E+Desenvolvedor+Full+Stack;%3E+Cientista+de+Dados;%3E+Engenheiro+de+Machine+Learning;%3E+Analista+de+Dados" alt="Áreas de atuação de Murilo Roque" />
+</p>
 
+<p align="center">
 <a href="https://www.linkedin.com/in/murilotroque/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
@@ -16,6 +19,7 @@
   <img src="https://img.shields.io/badge/Proton%20Mail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Proton Mail" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=mucamuca&style=for-the-badge&color=6D4AFF" alt="Visualizações do perfil" />
+</p>
 
 </div>
 
