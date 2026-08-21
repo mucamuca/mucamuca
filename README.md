@@ -4,7 +4,7 @@
 
 # Olá, eu sou o Murilo Roque 👋
 
-### Estudante de Tecnologia • Dados • Soluções que saem do papel
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4B4B&center=true&vCenter=true&width=700&lines=%3E+Resolvedor+de+problemas;%3E+Desenvolvedor+Full+Stack;%3E+Cientista+de+Dados;%3E+Engenheiro+de+Machine+Learning;%3E+Analista+de+Dados" alt="Áreas de atuação de Murilo Roque" />
 
 <a href="https://www.linkedin.com/in/murilotroque/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
